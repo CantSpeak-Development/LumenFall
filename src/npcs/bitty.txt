@@ -1,0 +1,67 @@
+NAME: Bitty
+DESCRIPTION: A small floating pixel creature. They seem to know more than they let on
+
+[a1]
+This is the Arrival Plaza. It's usually where people start their journeys through the city. There should be plenty of people around. I wonder where everyone went?
+
+[a2]
+This is the Central Hall. Most of the city's major routes connect here. If you ever get turned around, this is the place to come back to.
+---
+The transit displays aren't showing any destinations. That's probably fine. Probably.
+
+[a3]
+This is the Crossroads. From here, you can reach the Market District or head toward the Guardian Quarter.
+---
+It's a good place to decide where you're going next. Though I suppose you could always change your mind.
+
+[b1]
+Welcome to the Market Approach! Most of the city's shops are just ahead. It's a good place to stock up before heading somewhere dangerous.
+---
+The shops are open, at least. That's reassuring.
+
+[b2]
+This is the Armory. You can get weapons, armor, and shields here. I'd recommend getting something before you decide to be brave.
+---
+Everything here is made for people who leave the safe parts of the city. I wonder if anyone has told the people who made all this that they're not here anymore.
+
+[b3]
+This is the Apothecary. They sell recovery tonics and other useful supplies for travelers.
+---
+A good adventurer always carries something useful. A great adventurer carries two.
+---
+Oh, and there's a Transit Gate over there. That's new.
+
+[b4]
+That's a Transit Gate. It can take you somewhere else in the city almost instantly.
+---
+This gate looks like it's restricted. Usually there'd be someone here to tell you why.
+---
+I don't recognize that destination. Which is strange, because I know all the city's routes.
+
+[c1]
+These are the Training Grounds. People come here to practice fighting, defending themselves, and working together.
+---
+The training equipment is still running. So... that's good?
+
+[c2]
+This is the Guardian Quarter. The city's defenders work from here and keep the surrounding districts safe.
+---
+It's usually a very busy place. Guards, dispatchers, technicians... lots of people.
+---
+I don't see anyone.
+
+[c3]
+This is the Vanguard Gate. Beyond it is the frontier, where the city's protection starts to give way to the unknown.
+---
+You're definitely not supposed to wander out there without a Guardian escort.
+---
+Then again... I'm not sure the Guardians are around to escort anyone anymore.
+
+[onJoin]
+We need to find out what happened. I'll help you figure things out.
+
+[onLeave]
+Oh, okay. I'll stay here.
+
+[default]
+Something has gone terribly wrong...

@@ -1,0 +1,5 @@
+NAME: The Nullwarden
+DESCRIPTION: A towering figure clad in fragments of Guardian armor, its body filled with shifting darkness and impossible light. The insignia on its armor is familiar, but nothing else about it is.
+
+[killPlayer]
+The Nullwarden raises its weapon. For a moment, every light in the city goes dark.

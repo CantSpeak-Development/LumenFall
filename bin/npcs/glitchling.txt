@@ -1,0 +1,5 @@
+NAME: Glitchling 
+DESCRIPTION: A small creature made of flickering light and broken pixels. Its shape keeps shifting between something almost familiar and something that shouldn't exist.
+
+[killPlayer]
+The creature flickers violently as the world around you goes strangely quiet.

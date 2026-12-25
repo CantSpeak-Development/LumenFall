@@ -1,0 +1,14 @@
+NAME: Juno
+DESCRIPTION: A cheerful market runner with a battered delivery bag and a collection of shop keys hanging from their belt.
+
+[b1]
+If you're looking for something, someone around here probably sells it. Weapons, supplies, food, weird little gadgets... everything.
+
+[onJoin]
+Sure, why not? I've got nowhere else I need to be right now. Besides, this sounds way more interesting than waiting around here.
+
+[onLeave]
+Fair enough. I'll stick around the market. If you need supplies, you know where to find me.
+
+[default]
+It's been strangely quiet today. Not bad quiet, either. More like everyone's waiting for something to happen.

@@ -1,0 +1,14 @@
+NAME: Rowan
+DESCRIPTION: A young Guardian support officer in a neatly maintained uniform.
+
+[c2]
+The Guardians protect the city, but we're not soldiers for the sake of being soldiers. Our job is to make sure everyone gets home safely.
+
+[onJoin]
+Then let's do this properly. Stay close, watch your surroundings, and if something goes wrong, tell me immediately.
+
+[onLeave]
+Understood. I'll return to the Quarter and see what I can find out. Be careful out there.
+
+[default]
+The communications network should be full of reports right now. Instead, there's nothing. No calls. No alerts. Nothing.

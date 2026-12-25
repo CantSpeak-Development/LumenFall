@@ -1,0 +1,13 @@
+NAME: Mara
+DESCRIPTION: A young courier in a bright delivery jacket, resting beside a battered electric bike. Her delivery bag is covered in colorful patches from all over the city.
+
+[onJoin] 
+Okay, I'm in. I was already supposed to be heading this way anyway. Might as well have some company.
+
+[onLeave] 
+Alright. I'll get back to my route. Try not to get yourself into too much trouble.
+
+[default]
+I spend half my day crossing this place. You'd think I'd get tired of it, but there's always somewhere new to go.
+---
+Something's off today. I've been waiting for a delivery pickup that should've arrived hours ago.

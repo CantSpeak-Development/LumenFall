@@ -1,0 +1,5 @@
+NAME: Rift Hound
+DESCRIPTION: A lean, four-legged creature formed from dark energy and fractured light. It moves like a hunting animal, but its body occasionally breaks apart into static before snapping back together.
+
+[killPlayer] 
+The Rift Hound lets out a distorted howl as the lights around it flicker.
